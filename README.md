@@ -3,7 +3,7 @@
 Clean reference implementation of the two-stage non-blind deblurring pipeline (350 x 350):
 
 - `high-LRRA.py`: Grayscale conversion, M x N Gaussian PSF blur simulation (replicate boundary conditions), and high-iteration LRRA deconvolution saving outputs at specified iteration checkpoints.
-- `model.py`: SE-Attention Global-Residual U-Net (`350 x 350 x 3`).
+- `model.py`: SE-Attention Global-Residual U-Net (`350 x 350 x 1`).
 - `Train.py`: Two-stage training script using `(1 - lambda) L2 + lambda L1` loss (`0.85 MSE + 0.15 L1`).
 - `evaluate.py`: Quantitative evaluation of `PSNR`, `SSIM`, `MSE`, `Ringing Metric`, `HaloMSE`, `W_10-90`, `S_edge`, and `Delta PSD_HF`.
 
